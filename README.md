@@ -103,7 +103,7 @@ cd ServiceHelpDeskSystem
 
 Open `CapstoneSolution.sln` in Visual Studio, or use the .NET CLI from
 the repository root.
-
+ 
 ``` bash
 dotnet restore
 dotnet build
